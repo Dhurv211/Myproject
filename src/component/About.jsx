@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import '../AboutUs.css';
 
-import { Menu, X, ChevronDown, Calendar, Users, Image, Briefcase, Heart, Star, Award, Clock, MapPin, Phone, Mail, Instagram, Facebook, Twitter } from 'lucide-react';
+import { Menu, X, ChevronDown, Calendar, Briefcase, Heart, Star } from 'lucide-react';
 
 
 
@@ -16,17 +15,17 @@ const AboutUs = () => {
         { id: 'corporate', label: 'Corporate', icon: <Briefcase size={16} className="mr-2" />, href: '/Corporate' },
         { id: 'all', label: 'All', icon: <Star size={16} className="mr-2" />, href: '/all' }
       ];
-        const [isOpen, setIsOpen] = useState(false);
         const[username,setUsername] = useState("");
-        
+
         const [approvedComments, setApprovedComments] = useState([]);
           const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState(null);
-      
-    
-      
+
+
+
      useEffect(() => {
         fetchApprovedComments();
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 useEffect(() => {
     const storedUsername = localStorage.getItem("username");
@@ -68,23 +67,10 @@ useEffect(() => {
         window.location.href = '/EventCandidate';   // Redirect to login page
     }
 };
-    const [formStatus, setFormStatus] = useState({
+    const [, setFormStatus] = useState({
         submitting: false,
         success: false,
         error: null
-    });
-
-    const [companyInfo, setCompanyInfo] = useState({
-        name: 'TechInnovate Solutions',
-        founded: '2020',
-        mission: 'Empowering businesses through innovative technology solutions',
-        vision: 'To be the leading provider of digital transformation services worldwide',
-        stats: {
-            projects: 150,
-            clients: 85,
-            team: 45,
-            satisfaction: 98
-        }
     });
 
     const handleChange = (e) => {
@@ -125,7 +111,8 @@ useEffect(() => {
             }
 
             const result = await response.json();
-            
+            console.log('Form submit response:', result);
+
             setFormStatus({ submitting: false, success: true, error: null });
             setFormData({ title: '', content: '', email: '' });
             

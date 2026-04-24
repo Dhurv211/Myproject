@@ -40,11 +40,8 @@ const handleInputChange = (e) => {
     { number: '500+', label: 'Events Completed', icon: <Award size={24} /> },
     { number: '50+', label: 'Expert Team', icon: <Users size={24} /> },
     { number: '98%', label: 'Happy Clients', icon: <Heart size={24} /> },
-    { number: '10+', label: 'Years Experience', icon: <Clock size={24} /> }
+  { number: '10+', label: 'Years Experience', icon: <Clock size={24} /> }
   ];
-  const logout = () =>{
-    window.location.href='/EventCandidate'
-  }  
 const [events, setEvents] = useState([]); // your existing events/comments
     const [showForm, setShowForm] = useState(false);
     
@@ -496,9 +493,9 @@ useEffect(() => {
             <h4>Elite Events</h4>
             <p>Creating unforgettable experiences that last a lifetime.</p>
             <div className="social-icons">
-              <a href="#"><Instagram size={20} /></a>
-              <a href="#"><Facebook size={20} /></a>
-              <a href="#"><Twitter size={20} /></a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"><Instagram size={20} /></a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"><Facebook size={20} /></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"><Twitter size={20} /></a>
             </div>
           </div>
           <div className="footer-section">

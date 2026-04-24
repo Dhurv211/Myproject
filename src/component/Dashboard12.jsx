@@ -16,9 +16,9 @@ const Dashboard = ({ comment, onSuccess }) => {
   const [commentss, setCommentss] = useState([]);
   const [loading, setLoading] = useState(true);
   const [username, setusername] = useState('')
-  const [errors, setErrors] = useState({});
-  
-  const [events, setEvents] = useState([]);
+  const [, setErrors] = useState({});
+
+  const [, setEvents] = useState([]);
     const [loadingId, setLoadingId] = useState(null);
 
 

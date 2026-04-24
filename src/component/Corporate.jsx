@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { X, Download, Heart } from 'lucide-react';
 import '../corpo.css';
-import { Menu, ChevronDown, Calendar, Users, Image, Briefcase, Star, Award, Clock, MapPin, Phone, Mail, Instagram, Facebook, Twitter } from 'lucide-react';
+import { Menu, ChevronDown, Calendar, Briefcase, Star } from 'lucide-react';
 import axios from 'axios';
 const Wedding = () => {
   const [images, setImages] = useState([]);
