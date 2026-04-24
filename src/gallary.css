@@ -1,0 +1,20 @@
+.gal-grid{
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.gal-card{
+    padding: 10px 20px;
+    border: 2px solid gray;
+    cursor: pointer;
+
+
+}
+.gal-card:hover{
+    transform: scale(1.1);
+}
+.gal-icon{
+    font-family: Arial, Helvetica, sans-serif;
+}
+

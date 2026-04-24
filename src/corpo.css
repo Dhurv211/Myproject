@@ -1,0 +1,181 @@
+/* Page Styling */
+.wedding-page {
+  padding: 40px 8%;
+  background: #f5f5f5;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+.wedding-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.wedding-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #111;
+}
+
+.welcome-text {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Container */
+.events-container {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* Card Layout */
+.event-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Image */
+.event-image {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.event-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.event-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Content Box */
+.event-content {
+  flex: 1;
+  background: #000;
+  color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.event-title {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* Description */
+.event-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+/* Button */
+.view-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #fff;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: #ff4d6d;
+  color: #fff;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  width: 80%;
+  max-width: 900px;
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.full-image-wrapper img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.modal-bottom {
+  padding: 20px;
+  color: #fff;
+}
+
+.modal-name {
+  margin-bottom: 10px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.action-btn {
+  padding: 10px 15px;
+  border: none;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.heart-btn {
+  background: #ff4d6d;
+  color: #fff;
+}
+
+/* 🔥 RESPONSIVE */
+@media (max-width: 900px) {
+  .event-card {
+    flex-direction: column;
+  }
+
+  .event-image img {
+    height: 300px;
+  }
+
+  .event-content {
+    width: 100%;
+  }
+}

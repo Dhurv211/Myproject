@@ -1,0 +1,395 @@
+/* ==================== AboutUs.css - Modern Event Management Style ==================== */
+
+.about-us {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f8f9fa;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #c026d3; /* Elegant pink-purple */
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.logo-icon {
+    margin-right: 10px;
+    color: #c026d3;
+}
+
+.logo-text span {
+    color: #7e22ce;
+}
+
+.nav-links.desktop {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #c026d3;
+}
+
+.dropdown-trigger {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #374151;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 12px 0;
+    margin-top: 10px;
+    min-width: 180px;
+    z-index: 100;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #374151;
+    transition: all 0.3s;
+}
+
+.dropdown-item:hover {
+    background: #f3e8ff;
+    color: #c026d3;
+    padding-left: 25px;
+}
+
+/* Simple Container & Sections */
+.simple-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Header */
+.simple-header {
+    text-align: center;
+    padding: 4rem 1rem 2rem;
+    background: linear-gradient(135deg, #c026d3, #7e22ce);
+    color: white;
+    border-radius: 0 0 30px 30px;
+}
+
+.simple-header h1 {
+    font-size: 3.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.header-tagline {
+    font-size: 1.3rem;
+    opacity: 0.95;
+}
+
+/* Hero */
+.simple-hero {
+    padding: 5rem 1rem;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://source.unsplash.com/random/1600x900/?wedding,event') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+    margin: 2rem 0;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+}
+
+.hero-btn {
+    background: #c026d3;
+    color: white;
+    border: none;
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.hero-btn:hover {
+    background: #9f1a9e;
+    transform: translateY(-3px);
+}
+
+/* Section Title */
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 4rem 0 2.5rem;
+    color: #4c1d95;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background: #c026d3;
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Story Section */
+.simple-story {
+    padding: 3rem 1rem;
+    background: white;
+    border-radius: 20px;
+    margin-bottom: 3rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.story-content p {
+    font-size: 1.15rem;
+    max-width: 900px;
+    margin: 1.5rem auto;
+    text-align: center;
+    color: #4b5563;
+}
+
+/* Services */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.service-card {
+    background: white;
+    padding: 2.5rem 1.5rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(192, 38, 211, 0.15);
+}
+
+.service-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Team */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.team-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    transition: all 0.3s;
+}
+
+.team-card:hover {
+    transform: scale(1.03);
+}
+
+.team-avatar {
+    font-size: 4.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Feedback Form */
+.simple-form-section {
+    background: white;
+    padding: 4rem 2rem;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    margin: 4rem 0;
+}
+
+.simple-form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 1.8rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #4c1d95;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: border 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #c026d3;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(192, 38, 211, 0.1);
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #c026d3, #7e22ce);
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.submit-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(192, 38, 211, 0.3);
+}
+
+/* Approved Comments */
+.approved-comments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.8rem;
+    margin-top: 2rem;
+}
+
+.comment-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    border-left: 6px solid #c026d3;
+}
+
+.comment-title {
+    color: #4c1d95;
+    margin-bottom: 0.8rem;
+}
+
+.approval-badge {
+    display: inline-block;
+    background: #ecfdf5;
+    color: #10b981;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+/* Contact Info & Footer */
+.contact-info {
+    text-align: center;
+    padding: 3rem 1rem;
+    font-size: 1.1rem;
+    color: #4b5563;
+}
+
+.contact-info p {
+    margin: 12px 0;
+}
+
+.footer {
+    background: #1f2937;
+    color: #9ca3af;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .simple-header h1 {
+        font-size: 2.6rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2.4rem;
+    }
+    
+    .nav-links.desktop {
+        display: none;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.service-card, .team-card, .comment-card {
+    animation: fadeInUp 0.6s ease forwards;
+}
